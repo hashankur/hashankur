@@ -1,41 +1,24 @@
-# Some of my recent work
+<div align="center">
 
-- [Desktop Shell](https://github.com/hashankur/desktop-shell) - Custom shell for wayland compositors
-- [File Share](https://github.com/hashankur/file-share) - A simple file sharing server
-- [Personal website/portfolio](https://hashankur.pages.dev/)
-- [Suriya Air Conditioning](https://suriya-aircon.pages.dev/)
+# Hi, I'm Hashan 👋
 
-## Archived
+Engineering high-performance systems and intuitive interface design.
 
-- [Mindtheatre](https://hashankur.pages.dev/projects/mindtheatre/) - An emotion-based movie recommendation system
-- [St. Peter's College, Colombo 04 - Negombo Branch](https://spcnegombo.pages.dev/)
+<a href="https://hashankur.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-hashankur.pages.dev-1e66f5?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/hashankur/"><img src="https://img.shields.io/badge/LinkedIn-hashankur-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
 
-<br>
+<br><br>
 
 <picture>
-  <source
-    srcset="https://github.com/hashankur/hashankur/raw/grs/langs-github_dark.svg"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github.com/hashankur/hashankur/raw/grs/langs-catppuccin_latte.svg"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://github.com/UlyssesZh/UlyssesZh/raw/grs/langs-light.svg" />
+  <source srcset="assets/stack-dark.svg" media="(prefers-color-scheme: dark)" />
+  <img src="assets/stack-light.svg" alt="Tech stack: TypeScript, Python, React, Next.js, Expo, TanStack, Svelte, Astro, Nix, Linux" />
 </picture>
 
- <!-- [![roadmap.sh](https://api.roadmap.sh/v1-badge/tall/660fa066da1671f986212599?variant=light&roadmaps=devops%2Cfull-stack%2Candroid%2Cdatastructures-and-algorithms)](https://roadmap.sh) -->
+<br><br>
 
+<picture>
+  <source srcset="https://github.com/hashankur/hashankur/raw/grs/langs-github_dark.svg" media="(prefers-color-scheme: dark)" />
+  <img src="https://github.com/hashankur/hashankur/raw/grs/langs-catppuccin_latte.svg" alt="Top languages" />
+</picture>
 
-<!--
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>

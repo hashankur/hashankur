@@ -8,41 +8,37 @@ on:
   #     - master
 
 jobs:
-  generate-langs:
+  generate:
     strategy:
       matrix:
         theme: [catppuccin_latte, github_dark]
     runs-on: ubuntu-latest
-    name: Generate top language cards
+    name: Generate cards (${{ matrix.theme }})
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Generate stats-${{ matrix.theme }}
+      - name: Top languages
         uses: stats-organization/github-readme-stats-action@v1
-        id: generate
         with:
           token: ${{ secrets.PAT_1 }}
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&disable_animations=true&hide_border=true&hide=cmake,glsl,hack,scss,objective-c,ruby,starlark,emacs%20lisp,swift,html,c%2B%2B,jupyter%20notebook,blade,css&exclude_repo=dotfiles_old&theme=${{ matrix.theme }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&disable_animations=true&hide_border=true&hide=cmake,glsl,hack,scss,objective-c,ruby,starlark,emacs%20lisp,swift,html,c%2B%2B,jupyter%20notebook,blade,css,plpgsql,b%20(formal%20method)&exclude_repo=dotfiles_old&theme=${{ matrix.theme }}
           path: grs/langs-${{ matrix.theme }}.svg
           card: top-langs
-      - name: Upload langs-${{ matrix.theme }}
+      - name: Upload cards
         uses: actions/upload-artifact@v4
         with:
-          name: langs-${{ matrix.theme }}
+          name: cards-${{ matrix.theme }}
           path: grs
   push:
     permissions: write-all
     runs-on: ubuntu-latest
     name: Push
-    needs: [generate-langs]
+    needs: [generate]
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: langs-github_dark
-          path: grs
-      - uses: actions/download-artifact@v4
-        with:
-          name: langs-catppuccin_latte
+          pattern: cards-*
+          merge-multiple: true
           path: grs
       - name: Push
         uses: crazy-max/ghaction-github-pages@v4
